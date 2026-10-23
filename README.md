@@ -29,4 +29,4 @@ For two and a half years I worked on the backend of an enterprise finance platfo
 
 Tell me the problem and we'll work out the solution together.
 
-[cahitarslan.com](https://cahitarslan.com) · [cahitarslan93@outlook.com](mailto:cahitarslan93@outlook.com) · [LinkedIn](https://www.linkedin.com/in/cahit-arslan/)
+[cahitarslan.com](https://cahitarslan.com) · [contact@cahitarslan.com](mailto:contact@cahitarslan.com) · [LinkedIn](https://www.linkedin.com/in/cahit-arslan/)
