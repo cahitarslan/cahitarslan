@@ -4,17 +4,17 @@
 
 I build software that solves problems for companies: AI integration, workflow automation and .NET backends. I work from Ankara, on contract or on fixed-scope projects.
 
-For two and a half years I worked on the backend of an enterprise finance platform at Paranumus. I cut bulk data imports from minutes to seconds, moved critical modules for more than 200 enterprise users to a new architecture without downtime, and shipped AI parsing for bank statements and loan documents.
+For two and a half years I worked on the backend of an enterprise financial management system at Paranumus. I shipped AI features that companies used every day: a parser that reads bank loan documents and loads the installment schedule into the system, an importer that sorts credit card statement lines into accounting accounts, and an AI financial analyst that turns a cash-flow period into concrete action steps. Around them I built credit and installment management, recurring transactions with business-day rules, more than 50 financial reports and live dashboards. I also cut bulk imports from minutes to seconds and moved more than 200 enterprise users to a new architecture without downtime.
 
 ## What I can build for you
 
-- **AI integration.** Systems that read invoices, statements and contracts with OCR and LLMs, write the data into your software, and ask a person to confirm the fields they are unsure about.
-- **Workflow automation.** Reports and data transfers that run on their own instead of being stitched together by hand in spreadsheets.
+- **AI integration.** Features that read documents, sort transactions and interpret your data: an installment schedule pulled out of a loan PDF, statement lines filed into the right accounts, cash flow turned into suggested actions. Fields the model is unsure about go to a person to confirm.
+- **Workflow automation.** Recurring transactions, data imports, reports and dashboards that run on their own instead of being stitched together by hand in spreadsheets.
 - **.NET backend and web.** APIs, integrations and data migrations, plus fast websites and admin panels for small businesses.
 
 ## Live work
 
-- **[megainsaatemlak.com](https://megainsaatemlak.com)**: website for a construction, interior design and real estate firm in Ankara, with a cost calculator, construction progress tracking and a one-tap WhatsApp quote request.
+- **[Mega İnşaat & Emlak](https://megainsaatemlak.com)**: website for a construction, interior design and real estate firm in Ankara, with a cost calculator, construction progress tracking and a one-tap WhatsApp quote request.
 - **[I Bring The Chaos](https://store.steampowered.com/app/2674230)**: a 2D action RPG released on Steam on 5 January 2024. I wrote its gameplay systems in Unity.
 
 ## Stack
