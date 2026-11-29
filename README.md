@@ -1,6 +1,6 @@
 **English** | [Türkçe](README.tr.md)
 
-<img src="banner.png" alt="Cahit Arslan: AI integration, automation, .NET. I build software that solves problems for companies. Open source: payment-core, aldanma, evrakci, turkish-token-cost." width="100%">
+<img src="banner.png" alt="Cahit Arslan: AI integration, automation, .NET. I build software that solves problems for companies. Open source: payment-core, dayanak, aldanma, evrakci, plus 11 live demos." width="100%">
 
 <p>
   <a href="https://cahitarslan.com"><img alt="cahitarslan.com" src="https://img.shields.io/badge/site-cahitarslan.com-e8894b?labelColor=12100e"></a>

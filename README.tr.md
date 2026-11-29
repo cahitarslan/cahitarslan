@@ -1,6 +1,6 @@
 [English](README.md) | **Türkçe**
 
-<img src="banner.tr.png" alt="Cahit Arslan: yapay zeka entegrasyonu, otomasyon, .NET. Şirketlerin sorunlarını çözen yazılımlar yapıyorum. Açık kaynak: payment-core, aldanma, evrakci, turkish-token-cost." width="100%">
+<img src="banner.tr.png" alt="Cahit Arslan: yapay zeka entegrasyonu, otomasyon, .NET. Şirketlerin sorunlarını çözen yazılımlar yapıyorum. Açık kaynak: payment-core, dayanak, aldanma, evrakci ve 11 canlı demo." width="100%">
 
 <p>
   <a href="https://cahitarslan.com"><img alt="cahitarslan.com" src="https://img.shields.io/badge/site-cahitarslan.com-e8894b?labelColor=12100e"></a>
