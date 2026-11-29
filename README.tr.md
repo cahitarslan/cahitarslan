@@ -17,6 +17,15 @@
 
 Öncesinde Synesthesia Games'te Unity geliştiricisi, Kahraman Yazılım'da full stack geliştirici olarak çalıştım. Toplamda yaklaşık dört yıllık profesyonel deneyim. Bülent Ecevit Üniversitesi Bilgisayar Mühendisliği'ni fakülte birincisi olarak bitirdim.
 
+## Öne çıkan: Payment Core
+
+<a href="https://payment-core.cahitarslan.com/demo/"><img src="https://github.com/cahitarslan/payment-core/raw/main/docs/assets/demo.tr.gif" alt="Payment Core canlı demo: aynı ödeme aynı anda 20 kez gönderiliyor, para yalnızca bir kez hareket ediyor" width="100%"></a>
+
+**Aynı ödemeyi aynı anda 20 kez gönder. Para bir kez hareket eder.** Çift taraflı hesap defteri, tekrar koruması (idempotency), satır kilitleri, banka hata verse de güvenli para çekme, outbox ve gün sonu mutabakatı olan küçük bir ödeme çekirdeği. .NET 10, PostgreSQL, RabbitMQ, OpenTelemetry. Gerçek PostgreSQL üzerinde 87 test.
+
+<a href="https://payment-core.cahitarslan.com/demo/"><img alt="Canlı dene: payment-core.cahitarslan.com" src="https://img.shields.io/badge/Canlı_dene-payment--core.cahitarslan.com-6cc0ae?labelColor=12100e"></a>
+<a href="https://github.com/cahitarslan/payment-core"><img alt="Kaynak kod" src="https://img.shields.io/badge/Kaynak_kod-GitHub-e8894b?labelColor=12100e&logo=github&logoColor=white"></a>
+
 ## Sizin için neler yapabilirim
 
 - **Yapay zeka entegrasyonu.** Belge okuyan, işlemleri sınıflandıran ve verinizi yorumlayan özellikler: kredi PDF'inden çıkarılan taksit planı, doğru hesaplara dağıtılan ekstre satırları, önerilen adımlara dönüşen nakit akışı. Modelin emin olmadığı alanlar onay için bir kişiye gider.
@@ -25,15 +34,16 @@
 
 ## Açık kaynak
 
-| Proje | Ne |
-|---|---|
-| **[Aldanma](https://github.com/cahitarslan/aldanma)** · [canlı](https://aldanma.cahitarslan.com) | Türkiye için açık kaynak dolandırıcılık kontrolü. Telefon numarası, IBAN, link ya da mesajın tamamını yapıştır; ne kadar riskli olduğunu ve kaç kişinin ihbar ettiğini gör. .NET 10, PostgreSQL. |
-| **[Evrakçı](https://github.com/cahitarslan/evrakci)** · [site](https://evrakci.cahitarslan.com) | Arabulucular için ücretsiz Windows uygulaması. Tek form, arabuluculuk dosyasının bütün evrakını doldurur ve Word ile UYAP (.udf) olarak kaydeder. Müvekkil bilgileri bilgisayardan çıkmaz. .NET 10, WPF, AGPL-3.0. |
-| **[payment-core](https://github.com/cahitarslan/payment-core)** | Küçük bir ödeme çekirdeği: çift taraflı defter, tekrar korumalı ödeme, güvenli para çekme, outbox ve mutabakat; her biri testle kanıtlı. .NET 10, PostgreSQL, RabbitMQ. |
-| **[payment-failure-lab](https://github.com/cahitarslan/payment-failure-lab)** | Ödeme sistemlerinde paranın kaybolduğu dokuz yol; gerçek PostgreSQL üzerinde yeniden üretildi, ölçüldü ve düzeltildi. |
-| **[turkish-token-cost](https://github.com/cahitarslan/turkish-token-cost)** | Aynı metin Türkçe ve İngilizce: Türkçe, tokenizer'a göre 1,43 ile 1,94 kat token tutuyor. |
-| **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** | Tüketici hukukuna dair 38 soru, ezberden ve kanuna dayanarak soruldu. Kaynağa bağlanınca yanlış cevap sıfıra indi. |
-| **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Tekrar üretilebilir ölçümler. PostgreSQL'e 1 milyon satır yazmak: döngüde EF Core SaveChanges ile 10 dk 23 sn, binary COPY ile 5,5 sn. |
+| Proje | Ne | Ölçüm |
+|---|---|---|
+| **[payment-core](https://github.com/cahitarslan/payment-core)** · [**▶ canlı demo**](https://payment-core.cahitarslan.com/demo/) | Küçük bir ödeme çekirdeği: çift taraflı defter, tekrar korumalı ödeme, güvenli para çekme, outbox ve mutabakat. .NET 10, PostgreSQL, RabbitMQ. | 87 test; aynı 20 istek, para bir kez hareket eder |
+| **[Dayanak](https://github.com/cahitarslan/dayanak)** · [**▶ canlı demo**](https://dayanak.cahitarslan.com) | Şirket belgeleri için kendi sunucunuzda çalışan arama kutusu. Türkçe sorun, cevabın her cümlesi kaynağını gösterir. Varsayılan yerel modelle veri sunucudan çıkmaz. .NET 10, pgvector, Ollama / Claude / OpenAI. | 2 çekirdekte 1B'lik modelle %81 doğru; arama 36 sorunun 36'sında doğru pasajı buluyor |
+| **[Aldanma](https://github.com/cahitarslan/aldanma)** · [**▶ canlı**](https://aldanma.cahitarslan.com) | Türkiye için açık kaynak dolandırıcılık kontrolü. Telefon numarası, IBAN, link ya da mesajın tamamını yapıştır; ne kadar riskli olduğunu ve kaç kişinin ihbar ettiğini gör. .NET 10, PostgreSQL. | 21 dolandırıcılık türü; C# ve JS motorları 304 test girdisinde aynı sonucu veriyor |
+| **[payment-failure-lab](https://github.com/cahitarslan/payment-failure-lab)** | Ödeme sistemlerinde paranın kaybolduğu dokuz yol; gerçek PostgreSQL üzerinde yeniden üretildi, ölçüldü ve düzeltildi. | Korumasız: 1.000 tekrarda 950 fazla çekim. Korumalı: 0 |
+| **[Evrakçı](https://github.com/cahitarslan/evrakci)** · [**site**](https://evrakci.cahitarslan.com) | Arabulucular için ücretsiz Windows uygulaması. Tek form, arabuluculuk dosyasının bütün evrakını doldurur ve Word ile UYAP (.udf) olarak kaydeder. Müvekkil bilgileri bilgisayardan çıkmaz. .NET 10, WPF, AGPL-3.0. | 9 arabuluculuk türü, her birinde 7 şablon |
+| **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Tekrar üretilebilir ölçümler. | PostgreSQL'e 1 milyon satır: döngüde EF Core SaveChanges ile 10 dk 23 sn, binary COPY ile 5,5 sn |
+| **[turkish-token-cost](https://github.com/cahitarslan/turkish-token-cost)** | Aynı metin Türkçe ve İngilizce. | Türkçe, tokenizer'a göre 1,43 ile 1,94 kat token tutuyor |
+| **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** | Tüketici hukuku soruları, ezberden ve kanuna dayanarak soruldu. | Kaynağa bağlanınca yanlış cevap sıfıra indi |
 
 Bunların hikâyesi [blogda](https://cahitarslan.com/blog/), örneğin [Ödeme sisteminde para nerelerde kaybolur?](https://cahitarslan.com/blog/odeme-sisteminde-para-nerede-kaybolur/) ve [Türkçe sormak yapay zekada yüzde 70 daha pahalı](https://cahitarslan.com/blog/turkce-token-maliyeti/). 2021-2022 yıllarından kalan repolarım salt okunur bir öğrenme arşivi olarak duruyor.
 

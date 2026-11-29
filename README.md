@@ -17,6 +17,15 @@ For two and a half years I worked on the backend of an enterprise financial mana
 
 Before that I worked as a Unity developer at Synesthesia Games and as a full stack developer at Kahraman Yazılım. That adds up to about four years of professional work. I studied Computer Engineering at Bülent Ecevit University and graduated first in my faculty.
 
+## Featured: Payment Core
+
+<a href="https://payment-core.cahitarslan.com/demo/"><img src="https://github.com/cahitarslan/payment-core/raw/main/docs/assets/demo.gif" alt="Payment Core live demo: the same payment is sent 20 times at once and money moves exactly once" width="100%"></a>
+
+**Send the same payment 20 times at once. Money moves once.** A small payment core with a double-entry ledger, idempotency keys, row locks, payouts that survive a failing bank, an outbox and end-of-day reconciliation. .NET 10, PostgreSQL, RabbitMQ, OpenTelemetry. 87 tests against a real PostgreSQL.
+
+<a href="https://payment-core.cahitarslan.com/demo/"><img alt="Try it live: payment-core.cahitarslan.com" src="https://img.shields.io/badge/Try_it_live-payment--core.cahitarslan.com-6cc0ae?labelColor=12100e"></a>
+<a href="https://github.com/cahitarslan/payment-core"><img alt="Source code" src="https://img.shields.io/badge/Source_code-GitHub-e8894b?labelColor=12100e&logo=github&logoColor=white"></a>
+
 ## What I can build for you
 
 - **AI integration.** Features that read documents, sort transactions and interpret your data: an installment schedule pulled out of a loan PDF, statement lines filed into the right accounts, cash flow turned into suggested actions. Fields the model is unsure about go to a person to confirm.
@@ -25,15 +34,16 @@ Before that I worked as a Unity developer at Synesthesia Games and as a full sta
 
 ## Open source
 
-| Project | What it is |
-|---|---|
-| **[Aldanma](https://github.com/cahitarslan/aldanma)** · [live](https://aldanma.cahitarslan.com) | An open-source scam checker for Türkiye. Paste a phone number, IBAN, link or a whole message and see how risky it is and how many people reported it. .NET 10, PostgreSQL. |
-| **[Evrakçı](https://github.com/cahitarslan/evrakci)** · [site](https://evrakci.cahitarslan.com) | A free Windows app for Turkish mediators. One form fills in every document of a mediation file and saves it as Word and UYAP (.udf). Client data never leaves the computer. .NET 10, WPF, AGPL-3.0. |
-| **[payment-core](https://github.com/cahitarslan/payment-core)** | A small payment core: double-entry ledger, idempotent payments, safe payouts, outbox and reconciliation, each proven by tests. .NET 10, PostgreSQL, RabbitMQ. |
-| **[payment-failure-lab](https://github.com/cahitarslan/payment-failure-lab)** | Nine ways payment systems lose money, reproduced on a real PostgreSQL, measured and fixed. |
-| **[turkish-token-cost](https://github.com/cahitarslan/turkish-token-cost)** | The same text in Turkish and English: Turkish takes 1.43 to 1.94 times the tokens, depending on the tokenizer. |
-| **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** | 38 questions on Turkish consumer law, asked from memory and grounded in the law. Grounded, wrong answers dropped to zero. |
-| **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Reproducible measurements. Writing 1 million rows to PostgreSQL: 10 min 23 s with EF Core SaveChanges in a loop, 5.5 s with binary COPY. |
+| Project | What it is | Measured |
+|---|---|---|
+| **[payment-core](https://github.com/cahitarslan/payment-core)** · [**▶ live demo**](https://payment-core.cahitarslan.com/demo/) | A small payment core: double-entry ledger, idempotent payments, safe payouts, outbox and reconciliation. .NET 10, PostgreSQL, RabbitMQ. | 87 tests; 20 identical requests, money moves once |
+| **[Dayanak](https://github.com/cahitarslan/dayanak)** · [**▶ live demo**](https://dayanak.cahitarslan.com) | A self-hosted search box for company documents. Ask in Turkish, every sentence of the answer cites its source. With the default local model no data leaves the server. .NET 10, pgvector, Ollama / Claude / OpenAI. | 81% correct on a 1B model with 2 CPU cores; search finds the right passage for 36 of 36 questions |
+| **[Aldanma](https://github.com/cahitarslan/aldanma)** · [**▶ live**](https://aldanma.cahitarslan.com) | An open-source scam checker for Türkiye. Paste a phone number, IBAN, link or a whole message and see how risky it is and how many people reported it. .NET 10, PostgreSQL. | 21 scam types; C# and JS engines agree on 304 test inputs |
+| **[payment-failure-lab](https://github.com/cahitarslan/payment-failure-lab)** | Nine ways payment systems lose money, reproduced on a real PostgreSQL, measured and fixed. | Unprotected: 950 extra charges per 1,000 retries. Protected: 0 |
+| **[Evrakçı](https://github.com/cahitarslan/evrakci)** · [**site**](https://evrakci.cahitarslan.com) | A free Windows app for Turkish mediators. One form fills in every document of a mediation file and saves it as Word and UYAP (.udf). Client data never leaves the computer. .NET 10, WPF, AGPL-3.0. | 9 mediation types, 7 templates each |
+| **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Reproducible measurements. | 1M rows into PostgreSQL: 10 min 23 s with EF Core SaveChanges in a loop, 5.5 s with binary COPY |
+| **[turkish-token-cost](https://github.com/cahitarslan/turkish-token-cost)** | The same text in Turkish and English. | Turkish takes 1.43 to 1.94 times the tokens |
+| **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** | Turkish consumer law questions, asked from memory and grounded in the law. | Grounded, wrong answers dropped to zero |
 
 The background for these is on the [blog](https://cahitarslan.com/en/blog/), for example [Where payment systems lose money](https://cahitarslan.com/en/blog/where-payment-systems-lose-money/) and [Asking AI in Turkish costs 70 percent more](https://cahitarslan.com/en/blog/turkish-token-cost/). My repositories from 2021-2022 are kept as a read-only learning archive.
 
