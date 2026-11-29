@@ -1,4 +1,13 @@
-<img src="banner.png" alt="Cahit Arslan: AI integration, automation, .NET" width="100%">
+**English** | [Türkçe](README.tr.md)
+
+<img src="banner.png" alt="Cahit Arslan: AI integration, automation, .NET. I build software that solves problems for companies. Open source: payment-core, aldanma, evrakci, turkish-token-cost." width="100%">
+
+<p>
+  <a href="https://cahitarslan.com"><img alt="cahitarslan.com" src="https://img.shields.io/badge/site-cahitarslan.com-e8894b?labelColor=12100e"></a>
+  <a href="https://cahitarslan.com/en/blog/"><img alt="Blog" src="https://img.shields.io/badge/blog-cahitarslan.com%2Fen%2Fblog-e8894b?labelColor=12100e"></a>
+  <a href="https://link.cahitarslan.com"><img alt="Links" src="https://img.shields.io/badge/links-link.cahitarslan.com-e8894b?labelColor=12100e"></a>
+  <a href="https://www.linkedin.com/in/cahit-arslan/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-cahit--arslan-e8894b?labelColor=12100e"></a>
+</p>
 
 # Hi, I'm Cahit.
 
@@ -14,13 +23,25 @@ Before that I worked as a Unity developer at Synesthesia Games and as a full sta
 - **Workflow automation.** Recurring transactions, data imports, reports and dashboards that run on their own instead of being stitched together by hand in spreadsheets.
 - **.NET backend and web.** APIs, integrations and data migrations, plus fast websites and admin panels for small businesses.
 
-## Projects
+## Open source
 
-- **[Evrakçı](https://github.com/cahitarslan/evrakci)**: a free, open-source Windows app for Turkish mediators. One form fills in every document of a mediation file and saves it as Word and UYAP (.udf), with Turkish suffixes and amounts in words handled. Client data never leaves the computer. .NET 10, WPF, AGPL-3.0.
+| Project | What it is |
+|---|---|
+| **[Aldanma](https://github.com/cahitarslan/aldanma)** · [live](https://aldanma.cahitarslan.com) | An open-source scam checker for Türkiye. Paste a phone number, IBAN, link or a whole message and see how risky it is and how many people reported it. .NET 10, PostgreSQL. |
+| **[Evrakçı](https://github.com/cahitarslan/evrakci)** · [site](https://evrakci.cahitarslan.com) | A free Windows app for Turkish mediators. One form fills in every document of a mediation file and saves it as Word and UYAP (.udf). Client data never leaves the computer. .NET 10, WPF, AGPL-3.0. |
+| **[payment-core](https://github.com/cahitarslan/payment-core)** | A small payment core: double-entry ledger, idempotent payments, safe payouts, outbox and reconciliation, each proven by tests. .NET 10, PostgreSQL, RabbitMQ. |
+| **[payment-failure-lab](https://github.com/cahitarslan/payment-failure-lab)** | Nine ways payment systems lose money, reproduced on a real PostgreSQL, measured and fixed. |
+| **[turkish-token-cost](https://github.com/cahitarslan/turkish-token-cost)** | The same text in Turkish and English: Turkish takes 1.43 to 1.94 times the tokens, depending on the tokenizer. |
+| **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** | 38 questions on Turkish consumer law, asked from memory and grounded in the law. Grounded, wrong answers dropped to zero. |
+| **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Reproducible measurements. Writing 1 million rows to PostgreSQL: 10 min 23 s with EF Core SaveChanges in a loop, 5.5 s with binary COPY. |
+
+The background for these is on the [blog](https://cahitarslan.com/en/blog/), for example [Where payment systems lose money](https://cahitarslan.com/en/blog/where-payment-systems-lose-money/) and [Asking AI in Turkish costs 70 percent more](https://cahitarslan.com/en/blog/turkish-token-cost/). My repositories from 2021-2022 are kept as a read-only learning archive.
+
+## Other work
+
 - **[Mega İnşaat & Emlak](https://megainsaatemlak.com)**: website for a construction, interior design and real estate firm in Ankara, with a cost calculator, construction progress tracking and a one-tap WhatsApp quote request.
 - **[I Bring The Chaos](https://store.steampowered.com/app/2674230)**: a 2D action RPG released on Steam on 5 January 2024. I wrote its gameplay systems in Unity.
-- **[Jet Jam](https://arengames.net/games/jetjam/)**: a plane puzzle game for phones, built in Unity. 500 levels in 50 cities, 14 languages, no timers. Coming to Google Play and the App Store.
-- **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)**: reproducible measurements, each with its code, raw results and one command to rerun it. One example: writing 1 million rows to PostgreSQL took 10 min 23 s with EF Core SaveChanges in a loop and 5.5 s with binary COPY.
+- **Jet Jam**: a plane puzzle game for phones, built in Unity. Coming soon to Google Play and the App Store.
 
 ## Stack
 
@@ -34,4 +55,4 @@ Before that I worked as a Unity developer at Synesthesia Games and as a full sta
 
 Tell me the problem and we'll work out the solution together.
 
-[cahitarslan.com](https://cahitarslan.com) · [contact@cahitarslan.com](mailto:contact@cahitarslan.com) · [LinkedIn](https://www.linkedin.com/in/cahit-arslan/)
+[cahitarslan.com](https://cahitarslan.com) · [Blog](https://cahitarslan.com/en/blog/) · [link.cahitarslan.com](https://link.cahitarslan.com) · [contact@cahitarslan.com](mailto:contact@cahitarslan.com) · [LinkedIn](https://www.linkedin.com/in/cahit-arslan/)
