@@ -32,26 +32,41 @@ Before that I worked as a Unity developer at Synesthesia Games and as a full sta
 - **Workflow automation.** Recurring transactions, data imports, reports and dashboards that run on their own instead of being stitched together by hand in spreadsheets.
 - **.NET backend and web.** APIs, integrations and data migrations, plus fast websites and admin panels for small businesses.
 
-## Open source
+## Projects
+
+Grouped the same way as on [cahitarslan.com/en/projects](https://cahitarslan.com/en/projects/): apps people use with real data, demos that show a skill, and benchmarks with open code and data. Everything below is open source.
+
+### 🟢 In use: apps running on real data
+
+| Project | What it is | Measured |
+|---|---|---|
+| **[Aldanma](https://github.com/cahitarslan/aldanma)** · [**▶ live**](https://aldanma.cahitarslan.com) | An open-source scam checker for Türkiye. Paste a phone number, IBAN, link or a whole message and see how risky it is and how many people reported it. .NET 10, PostgreSQL. | 21 scam types; C# and JS engines agree on 304 test inputs |
+| **[Evrakçı](https://github.com/cahitarslan/evrakci)** · [**site**](https://evrakci.cahitarslan.com) | A free Windows app for Turkish mediators. One form fills in every document of a mediation file and saves it as Word and UYAP (.udf). Client data never leaves the computer. .NET 10, WPF, AGPL-3.0. | 9 mediation types, 7 templates each |
+
+### 🔵 Demos: built to show a skill, running on sample data
 
 | Project | What it is | Measured |
 |---|---|---|
 | **[payment-core](https://github.com/cahitarslan/payment-core)** · [**▶ live demo**](https://payment-core.cahitarslan.com/demo/) | A small payment core: double-entry ledger, idempotent payments, safe payouts, outbox and reconciliation. .NET 10, PostgreSQL, RabbitMQ. | 87 tests; 20 identical requests, money moves once |
 | **[Dayanak](https://github.com/cahitarslan/dayanak)** · [**▶ live demo**](https://dayanak.cahitarslan.com) | A self-hosted search box for company documents. Ask in Turkish, every sentence of the answer cites its source. With the default local model no data leaves the server. .NET 10, pgvector, Ollama / Claude / OpenAI. | 81% correct on a 1B model with 2 CPU cores; search finds the right passage for 36 of 36 questions |
-| **[Aldanma](https://github.com/cahitarslan/aldanma)** · [**▶ live**](https://aldanma.cahitarslan.com) | An open-source scam checker for Türkiye. Paste a phone number, IBAN, link or a whole message and see how risky it is and how many people reported it. .NET 10, PostgreSQL. | 21 scam types; C# and JS engines agree on 304 test inputs |
-| **[payment-failure-lab](https://github.com/cahitarslan/payment-failure-lab)** | Nine ways payment systems lose money, reproduced on a real PostgreSQL, measured and fixed. | Unprotected: 950 extra charges per 1,000 retries. Protected: 0 |
-| **[Evrakçı](https://github.com/cahitarslan/evrakci)** · [**site**](https://evrakci.cahitarslan.com) | A free Windows app for Turkish mediators. One form fills in every document of a mediation file and saves it as Word and UYAP (.udf). Client data never leaves the computer. .NET 10, WPF, AGPL-3.0. | 9 mediation types, 7 templates each |
-| **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Reproducible measurements. | 1M rows into PostgreSQL: 10 min 23 s with EF Core SaveChanges in a loop, 5.5 s with binary COPY |
-| **[turkish-token-cost](https://github.com/cahitarslan/turkish-token-cost)** | The same text in Turkish and English. | Turkish takes 1.43 to 1.94 times the tokens |
-| **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** | Turkish consumer law questions, asked from memory and grounded in the law. | Grounded, wrong answers dropped to zero |
 
-The background for these is on the [blog](https://cahitarslan.com/en/blog/), for example [Where payment systems lose money](https://cahitarslan.com/en/blog/where-payment-systems-lose-money/) and [Asking AI in Turkish costs 70 percent more](https://cahitarslan.com/en/blog/turkish-token-cost/). My repositories from 2021-2022 are kept as a read-only learning archive.
+### ⚪ Benchmarks: open code and data behind the blog posts
+
+| Project | What it measures | Result |
+|---|---|---|
+| **[payment-failure-lab](https://github.com/cahitarslan/payment-failure-lab)** · [post](https://cahitarslan.com/en/blog/where-payment-systems-lose-money/) | Nine ways payment systems lose money, reproduced on a real PostgreSQL, measured and fixed. | Unprotected: 950 extra charges per 1,000 retries. Protected: 0 |
+| **[agent-fanout-lab](https://github.com/cahitarslan/agent-fanout-lab)** · [post](https://cahitarslan.com/en/blog/one-agent-or-ten/) | The same work given to one AI agent and to 3, 5 and 10 parallel workers. | 2.7x faster on simple work; on a code review split workers found 4.8 of 10 bugs, one agent 8.4 |
+| **[turkish-token-cost](https://github.com/cahitarslan/turkish-token-cost)** · [post](https://cahitarslan.com/en/blog/turkish-token-cost/) | The same text in Turkish and English. | Turkish takes 1.43 to 1.94 times the tokens |
+| **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** · [post](https://cahitarslan.com/en/blog/ai-without-sources-quotes-old-law/) | Turkish consumer law questions, asked from memory and grounded in the law. | Grounded, wrong answers dropped to zero |
+| **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Reproducible .NET and database measurements. | 1M rows into PostgreSQL: 10 min 23 s with EF Core SaveChanges in a loop, 5.5 s with binary COPY |
+
+More background is on the [blog](https://cahitarslan.com/en/blog/). My repositories from 2021-2022 are kept as a read-only learning archive.
 
 ## Other work
 
 - **[Mega İnşaat & Emlak](https://megainsaatemlak.com)**: website for a construction, interior design and real estate firm in Ankara, with a cost calculator, construction progress tracking and a one-tap WhatsApp quote request.
 - **[I Bring The Chaos](https://store.steampowered.com/app/2674230)**: a 2D action RPG released on Steam on 5 January 2024. I wrote its gameplay systems in Unity.
-- **Jet Jam**: a plane puzzle game for phones, built in Unity. Coming soon to Google Play and the App Store.
+- **Jet Jam**: a plane puzzle game for phones, built in Unity and live since 30 November 2026 on [Google Play](https://play.google.com/store/apps/details?id=com.arengames.jetjam) and the [App Store](https://apps.apple.com/app/jet-jam-plane-puzzle/id6834893118). I developed and shipped it.
 
 ## Stack
 

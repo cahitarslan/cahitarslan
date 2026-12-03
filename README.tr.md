@@ -32,26 +32,41 @@
 - **İş akışı otomasyonu.** Tablolarda elle birleştirilmek yerine kendi kendine çalışan tekrarlayan işlemler, veri aktarımları, raporlar ve paneller.
 - **.NET backend ve web.** API'ler, entegrasyonlar ve veri taşımaları; küçük işletmeler için hızlı web siteleri ve yönetim panelleri.
 
-## Açık kaynak
+## Projeler
+
+[cahitarslan.com/projeler](https://cahitarslan.com/projeler/) sayfasındakiyle aynı ayrım: gerçek veriyle kullanılan uygulamalar, bir yeteneği gösteren demolar ve kodu ile verisi açık ölçümler. Aşağıdakilerin hepsi açık kaynak.
+
+### 🟢 Kullanımda: gerçek veriyle çalışan uygulamalar
+
+| Proje | Ne | Ölçüm |
+|---|---|---|
+| **[Aldanma](https://github.com/cahitarslan/aldanma)** · [**▶ canlı**](https://aldanma.cahitarslan.com) | Türkiye için açık kaynak dolandırıcılık kontrolü. Telefon numarası, IBAN, link ya da mesajın tamamını yapıştır; ne kadar riskli olduğunu ve kaç kişinin ihbar ettiğini gör. .NET 10, PostgreSQL. | 21 dolandırıcılık türü; C# ve JS motorları 304 test girdisinde aynı sonucu veriyor |
+| **[Evrakçı](https://github.com/cahitarslan/evrakci)** · [**site**](https://evrakci.cahitarslan.com) | Arabulucular için ücretsiz Windows uygulaması. Tek form, arabuluculuk dosyasının bütün evrakını doldurur ve Word ile UYAP (.udf) olarak kaydeder. Müvekkil bilgileri bilgisayardan çıkmaz. .NET 10, WPF, AGPL-3.0. | 9 arabuluculuk türü, her birinde 7 şablon |
+
+### 🔵 Demolar: bir yeteneği göstermek için, örnek veriyle
 
 | Proje | Ne | Ölçüm |
 |---|---|---|
 | **[payment-core](https://github.com/cahitarslan/payment-core)** · [**▶ canlı demo**](https://payment-core.cahitarslan.com/demo/) | Küçük bir ödeme çekirdeği: çift taraflı defter, tekrar korumalı ödeme, güvenli para çekme, outbox ve mutabakat. .NET 10, PostgreSQL, RabbitMQ. | 87 test; aynı 20 istek, para bir kez hareket eder |
 | **[Dayanak](https://github.com/cahitarslan/dayanak)** · [**▶ canlı demo**](https://dayanak.cahitarslan.com) | Şirket belgeleri için kendi sunucunuzda çalışan arama kutusu. Türkçe sorun, cevabın her cümlesi kaynağını gösterir. Varsayılan yerel modelle veri sunucudan çıkmaz. .NET 10, pgvector, Ollama / Claude / OpenAI. | 2 çekirdekte 1B'lik modelle %81 doğru; arama 36 sorunun 36'sında doğru pasajı buluyor |
-| **[Aldanma](https://github.com/cahitarslan/aldanma)** · [**▶ canlı**](https://aldanma.cahitarslan.com) | Türkiye için açık kaynak dolandırıcılık kontrolü. Telefon numarası, IBAN, link ya da mesajın tamamını yapıştır; ne kadar riskli olduğunu ve kaç kişinin ihbar ettiğini gör. .NET 10, PostgreSQL. | 21 dolandırıcılık türü; C# ve JS motorları 304 test girdisinde aynı sonucu veriyor |
-| **[payment-failure-lab](https://github.com/cahitarslan/payment-failure-lab)** | Ödeme sistemlerinde paranın kaybolduğu dokuz yol; gerçek PostgreSQL üzerinde yeniden üretildi, ölçüldü ve düzeltildi. | Korumasız: 1.000 tekrarda 950 fazla çekim. Korumalı: 0 |
-| **[Evrakçı](https://github.com/cahitarslan/evrakci)** · [**site**](https://evrakci.cahitarslan.com) | Arabulucular için ücretsiz Windows uygulaması. Tek form, arabuluculuk dosyasının bütün evrakını doldurur ve Word ile UYAP (.udf) olarak kaydeder. Müvekkil bilgileri bilgisayardan çıkmaz. .NET 10, WPF, AGPL-3.0. | 9 arabuluculuk türü, her birinde 7 şablon |
-| **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Tekrar üretilebilir ölçümler. | PostgreSQL'e 1 milyon satır: döngüde EF Core SaveChanges ile 10 dk 23 sn, binary COPY ile 5,5 sn |
-| **[turkish-token-cost](https://github.com/cahitarslan/turkish-token-cost)** | Aynı metin Türkçe ve İngilizce. | Türkçe, tokenizer'a göre 1,43 ile 1,94 kat token tutuyor |
-| **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** | Tüketici hukuku soruları, ezberden ve kanuna dayanarak soruldu. | Kaynağa bağlanınca yanlış cevap sıfıra indi |
 
-Bunların hikâyesi [blogda](https://cahitarslan.com/blog/), örneğin [Ödeme sisteminde para nerelerde kaybolur?](https://cahitarslan.com/blog/odeme-sisteminde-para-nerede-kaybolur/) ve [Türkçe sormak yapay zekada yüzde 70 daha pahalı](https://cahitarslan.com/blog/turkce-token-maliyeti/). 2021-2022 yıllarından kalan repolarım salt okunur bir öğrenme arşivi olarak duruyor.
+### ⚪ Ölçümler: blog yazılarının arkasındaki açık kod ve veri
+
+| Proje | Neyi ölçüyor | Sonuç |
+|---|---|---|
+| **[payment-failure-lab](https://github.com/cahitarslan/payment-failure-lab)** · [yazı](https://cahitarslan.com/blog/odeme-sisteminde-para-nerede-kaybolur/) | Ödeme sistemlerinde paranın kaybolduğu dokuz yol; gerçek PostgreSQL üzerinde yeniden üretildi, ölçüldü ve düzeltildi. | Korumasız: 1.000 tekrarda 950 fazla çekim. Korumalı: 0 |
+| **[agent-fanout-lab](https://github.com/cahitarslan/agent-fanout-lab)** · [yazı](https://cahitarslan.com/blog/tek-ajan-mi-on-ajan-mi/) | Aynı iş bir yapay zeka ajanına ve 3, 5, 10 paralel işçiye verildi. | Basit işte 2,7 kat hız; kod incelemesinde bölünmüş işçiler 10 hatadan 4,8'ini, tek ajan 8,4'ünü buldu |
+| **[turkish-token-cost](https://github.com/cahitarslan/turkish-token-cost)** · [yazı](https://cahitarslan.com/blog/turkce-token-maliyeti/) | Aynı metin Türkçe ve İngilizce. | Türkçe, tokenizer'a göre 1,43 ile 1,94 kat token tutuyor |
+| **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** · [yazı](https://cahitarslan.com/blog/kaynaksiz-yapay-zeka-eski-kanunu-anlatiyor/) | Tüketici hukuku soruları, ezberden ve kanuna dayanarak soruldu. | Kaynağa bağlanınca yanlış cevap sıfıra indi |
+| **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Tekrar üretilebilir .NET ve veritabanı ölçümleri. | PostgreSQL'e 1 milyon satır: döngüde EF Core SaveChanges ile 10 dk 23 sn, binary COPY ile 5,5 sn |
+
+Daha fazlası [blogda](https://cahitarslan.com/blog/). 2021-2022 yıllarından kalan repolarım salt okunur bir öğrenme arşivi olarak duruyor.
 
 ## Diğer işler
 
 - **[Mega İnşaat & Emlak](https://megainsaatemlak.com)**: Ankara'da inşaat, iç mimari ve emlak firması için web sitesi; maliyet hesaplayıcı, inşaat ilerleme takibi ve tek dokunuşla WhatsApp teklif isteği.
 - **[I Bring The Chaos](https://store.steampowered.com/app/2674230)**: 5 Ocak 2024'te Steam'de çıkan 2D aksiyon RPG. Oynanış sistemlerini Unity'de yazdım.
-- **Jet Jam**: Unity ile yapılmış, telefonlar için bir uçak bulmaca oyunu. Yakında Google Play ve App Store'da.
+- **Jet Jam**: Unity ile yapılmış, telefonlar için bir uçak bulmaca oyunu. 30 Kasım 2026'dan beri [Google Play](https://play.google.com/store/apps/details?id=com.arengames.jetjam) ve [App Store](https://apps.apple.com/app/jet-jam-plane-puzzle/id6834893118)'da yayında. Geliştirip yayına aldım.
 
 ## Teknolojiler
 
