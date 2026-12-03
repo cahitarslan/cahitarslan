@@ -34,7 +34,7 @@ Before that I worked as a Unity developer at Synesthesia Games and as a full sta
 
 ## Projects
 
-Grouped the same way as on [cahitarslan.com/en/projects](https://cahitarslan.com/en/projects/): apps people use with real data, demos that show a skill, and benchmarks with open code and data. Everything below is open source.
+Grouped the same way as on [cahitarslan.com/en/projects](https://cahitarslan.com/en/projects/): apps people use with real data, demos that show a skill, and benchmarks with open code and data, with games at the end. Apps, demos and benchmarks are all open source.
 
 ### 🟢 In use: apps running on real data
 
@@ -60,13 +60,22 @@ Grouped the same way as on [cahitarslan.com/en/projects](https://cahitarslan.com
 | **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** · [post](https://cahitarslan.com/en/blog/ai-without-sources-quotes-old-law/) | Turkish consumer law questions, asked from memory and grounded in the law. | Grounded, wrong answers dropped to zero |
 | **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Reproducible .NET and database measurements. | 1M rows into PostgreSQL: 10 min 23 s with EF Core SaveChanges in a loop, 5.5 s with binary COPY |
 
+### 🎮 Games: live in the stores
+
+<img src="https://cahitarslan.com/img/oyunlar/jetjam-icon-v2-192.webp" alt="" width="64" height="64" align="left">
+
+**[Jet Jam: Plane Puzzle](https://arengames.net/games/jetjam/)** · Aren Games · Android and iOS  
+Clear the jammed airport in the right order, board passengers of the same colour and get every plane in the air. 50 cities, 500 levels, 14 languages. Free. I developed it in Unity and shipped it to both stores on 30 November 2026.
+
+<a href="https://play.google.com/store/apps/details?id=com.arengames.jetjam"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google_Play-Jet_Jam-6cc0ae?labelColor=12100e&logo=googleplay&logoColor=white"></a>
+<a href="https://apps.apple.com/app/jet-jam-plane-puzzle/id6834893118"><img alt="Download on the App Store" src="https://img.shields.io/badge/App_Store-Jet_Jam-6cc0ae?labelColor=12100e&logo=apple&logoColor=white"></a>
+
 More background is on the [blog](https://cahitarslan.com/en/blog/). My repositories from 2021-2022 are kept as a read-only learning archive.
 
 ## Other work
 
 - **[Mega İnşaat & Emlak](https://megainsaatemlak.com)**: website for a construction, interior design and real estate firm in Ankara, with a cost calculator, construction progress tracking and a one-tap WhatsApp quote request.
 - **[I Bring The Chaos](https://store.steampowered.com/app/2674230)**: a 2D action RPG released on Steam on 5 January 2024. I wrote its gameplay systems in Unity.
-- **Jet Jam**: a plane puzzle game for phones, built in Unity and live since 30 November 2026 on [Google Play](https://play.google.com/store/apps/details?id=com.arengames.jetjam) and the [App Store](https://apps.apple.com/app/jet-jam-plane-puzzle/id6834893118). I developed and shipped it.
 
 ## Stack
 

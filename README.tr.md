@@ -34,7 +34,7 @@
 
 ## Projeler
 
-[cahitarslan.com/projeler](https://cahitarslan.com/projeler/) sayfasındakiyle aynı ayrım: gerçek veriyle kullanılan uygulamalar, bir yeteneği gösteren demolar ve kodu ile verisi açık ölçümler. Aşağıdakilerin hepsi açık kaynak.
+[cahitarslan.com/projeler](https://cahitarslan.com/projeler/) sayfasındakiyle aynı ayrım: gerçek veriyle kullanılan uygulamalar, bir yeteneği gösteren demolar ve kodu ile verisi açık ölçümler; en sonda oyunlar. Uygulamalar, demolar ve ölçümlerin hepsi açık kaynak.
 
 ### 🟢 Kullanımda: gerçek veriyle çalışan uygulamalar
 
@@ -60,13 +60,22 @@
 | **[grounded-qa-benchmark](https://github.com/cahitarslan/grounded-qa-benchmark)** · [yazı](https://cahitarslan.com/blog/kaynaksiz-yapay-zeka-eski-kanunu-anlatiyor/) | Tüketici hukuku soruları, ezberden ve kanuna dayanarak soruldu. | Kaynağa bağlanınca yanlış cevap sıfıra indi |
 | **[dev-benchmarks](https://github.com/cahitarslan/dev-benchmarks)** | Tekrar üretilebilir .NET ve veritabanı ölçümleri. | PostgreSQL'e 1 milyon satır: döngüde EF Core SaveChanges ile 10 dk 23 sn, binary COPY ile 5,5 sn |
 
+### 🎮 Oyunlar: mağazada yayında
+
+<img src="https://cahitarslan.com/img/oyunlar/jetjam-icon-v2-192.webp" alt="" width="64" height="64" align="left">
+
+**[Jet Jam: Uçak Bulmacası](https://arengames.net/games/jetjam/)** · Aren Games · Android ve iOS  
+Havalimanında sıkışan uçakları doğru sırayla kaldır, aynı renk yolcuları bindir, her uçağı havalandır. 50 şehir, 500 seviye, 14 dil. Ücretsiz. Unity ile geliştirdim ve 30 Kasım 2026'da iki mağazada yayına aldım.
+
+<a href="https://play.google.com/store/apps/details?id=com.arengames.jetjam"><img alt="Google Play'den indir" src="https://img.shields.io/badge/Google_Play-Jet_Jam-6cc0ae?labelColor=12100e&logo=googleplay&logoColor=white"></a>
+<a href="https://apps.apple.com/app/jet-jam-plane-puzzle/id6834893118"><img alt="App Store'dan indir" src="https://img.shields.io/badge/App_Store-Jet_Jam-6cc0ae?labelColor=12100e&logo=apple&logoColor=white"></a>
+
 Daha fazlası [blogda](https://cahitarslan.com/blog/). 2021-2022 yıllarından kalan repolarım salt okunur bir öğrenme arşivi olarak duruyor.
 
 ## Diğer işler
 
 - **[Mega İnşaat & Emlak](https://megainsaatemlak.com)**: Ankara'da inşaat, iç mimari ve emlak firması için web sitesi; maliyet hesaplayıcı, inşaat ilerleme takibi ve tek dokunuşla WhatsApp teklif isteği.
 - **[I Bring The Chaos](https://store.steampowered.com/app/2674230)**: 5 Ocak 2024'te Steam'de çıkan 2D aksiyon RPG. Oynanış sistemlerini Unity'de yazdım.
-- **Jet Jam**: Unity ile yapılmış, telefonlar için bir uçak bulmaca oyunu. 30 Kasım 2026'dan beri [Google Play](https://play.google.com/store/apps/details?id=com.arengames.jetjam) ve [App Store](https://apps.apple.com/app/jet-jam-plane-puzzle/id6834893118)'da yayında. Geliştirip yayına aldım.
 
 ## Teknolojiler
 
