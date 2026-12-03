@@ -64,9 +64,9 @@ More background is on the [blog](https://cahitarslan.com/en/blog/). My repositor
 
 ## Other work
 
+- **[Jet Jam: Plane Puzzle](https://arengames.net/tr/games/jetjam/)**: a plane puzzle game for phones by Aren Games. I developed it in Unity and shipped it on 30 November 2026; it is free on [Google Play](https://play.google.com/store/apps/details?id=com.arengames.jetjam) and the [App Store](https://apps.apple.com/app/jet-jam-plane-puzzle/id6834893118). 50 cities, 500 levels, 14 languages.
 - **[Mega İnşaat & Emlak](https://megainsaatemlak.com)**: website for a construction, interior design and real estate firm in Ankara, with a cost calculator, construction progress tracking and a one-tap WhatsApp quote request.
 - **[I Bring The Chaos](https://store.steampowered.com/app/2674230)**: a 2D action RPG released on Steam on 5 January 2024. I wrote its gameplay systems in Unity.
-- **Jet Jam**: a plane puzzle game for phones, built in Unity and live since 30 November 2026 on [Google Play](https://play.google.com/store/apps/details?id=com.arengames.jetjam) and the [App Store](https://apps.apple.com/app/jet-jam-plane-puzzle/id6834893118). I developed and shipped it.
 
 ## Stack
 

@@ -64,9 +64,9 @@ Daha fazlası [blogda](https://cahitarslan.com/blog/). 2021-2022 yıllarından k
 
 ## Diğer işler
 
+- **[Jet Jam: Uçak Bulmacası](https://arengames.net/tr/games/jetjam/)**: Aren Games'in telefonlar için uçak bulmaca oyunu. Unity ile geliştirip 30 Kasım 2026'da yayına aldım; [Google Play](https://play.google.com/store/apps/details?id=com.arengames.jetjam) ve [App Store](https://apps.apple.com/app/jet-jam-plane-puzzle/id6834893118)'da ücretsiz. 50 şehir, 500 seviye, 14 dil.
 - **[Mega İnşaat & Emlak](https://megainsaatemlak.com)**: Ankara'da inşaat, iç mimari ve emlak firması için web sitesi; maliyet hesaplayıcı, inşaat ilerleme takibi ve tek dokunuşla WhatsApp teklif isteği.
 - **[I Bring The Chaos](https://store.steampowered.com/app/2674230)**: 5 Ocak 2024'te Steam'de çıkan 2D aksiyon RPG. Oynanış sistemlerini Unity'de yazdım.
-- **Jet Jam**: Unity ile yapılmış, telefonlar için bir uçak bulmaca oyunu. 30 Kasım 2026'dan beri [Google Play](https://play.google.com/store/apps/details?id=com.arengames.jetjam) ve [App Store](https://apps.apple.com/app/jet-jam-plane-puzzle/id6834893118)'da yayında. Geliştirip yayına aldım.
 
 ## Teknolojiler
 
